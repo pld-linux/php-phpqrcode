@@ -40,7 +40,7 @@ Some of the library features include:
 %setup -qc
 mv phpqrcode/* .
 %undos -f php CHANGELOG INSTALL README
-%patch0 -p1
+%patch -P0 -p1
 
 install -d examples
 mv index.php examples
