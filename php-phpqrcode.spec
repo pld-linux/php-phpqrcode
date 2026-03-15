@@ -3,7 +3,7 @@
 Summary:	PHP library for generating two-dimensional barcodes
 Name:		php-%{pkgname}
 Version:	1.1.4
-Release:	1
+Release:	2
 License:	LGPL v3
 Group:		Development/Languages/PHP
 Source0:	http://downloads.sourceforge.net/phpqrcode/phpqrcode-2010100721_%{version}.zip
